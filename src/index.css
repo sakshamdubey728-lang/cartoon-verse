@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Pixelify+Sans:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", "Inter", system-ui, sans-serif;
+  --font-pixel: "Pixelify Sans", "Fira Code", monospace;
+  --color-charcoal: #121212;
+  --color-soft-white: #F5F5F5;
+  --color-neon-aqua: #00F5D4;
+}
+
+/* Custom scrollbar matching neon design */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #121212;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f1f1f;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00F5D4;
+}
+
+/* Base custom styles to support high-contrast collector galleries */
+body {
+  background-color: #121212;
+  color: #F5F5F5;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Smooth custom utilities */
+.glow-border {
+  border: 1px solid rgba(0, 245, 212, 0.2);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.glow-border:hover {
+  border-color: #00F5D4;
+  box-shadow: 0 0 15px rgba(0, 245, 212, 0.4);
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(245, 245, 245, 0.3);
+  color: transparent;
+}
+
+.text-stroke-neon {
+  -webkit-text-stroke: 1px rgba(0, 245, 212, 0.4);
+  color: transparent;
+}
+
+/* Bold Typography / High Contrast Theme specific classes */
+.text-pixel {
+  font-family: var(--font-pixel), 'Courier New', Courier, monospace;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.neon-border {
+  border: 1px solid #00F5D4;
+  box-shadow: 0 0 15px rgba(0, 245, 212, 0.2);
+}
+
+.neon-text {
+  color: #00F5D4;
+  text-shadow: 0 0 8px rgba(0, 245, 212, 0.5);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.massive-title {
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  line-height: 0.85;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Cartoon Poster Universe",
+  "description": "An immersive cartoon discovery museum, interactive character explorer, customized poster creator, and collector marketplace featuring vibrant animations, custom styles, and detailed universes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
