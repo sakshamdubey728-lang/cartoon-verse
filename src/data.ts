@@ -5,7 +5,7 @@
 
 import { Cartoon, Character, Collectible } from "./types";
 // @ts-ignore
-import DoraemonMainImg from "./assets/images/regenerated_image_1781891869284.png";
+import DoraemonMainImg from "./assets/images/regenerated_image_1781892007262.png";
 
 export const CARTOONS: Cartoon[] = [
   {
