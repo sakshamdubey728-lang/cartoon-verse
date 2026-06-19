@@ -6,7 +6,7 @@
 import { motion } from "motion/react";
 import { Sparkles, ArrowRight, ShieldCheck, Stars } from "lucide-react";
 // @ts-ignore
-import DoraemonArt from "../assets/images/regenerated_image_1781757769669.jpg";
+import DoraemonArt from "../assets/images/doraemon_bold_poster_1781891166308.jpg";
 // @ts-ignore
 import NarutoArt from "../assets/images/regenerated_image_1781757770746.jpg";
 

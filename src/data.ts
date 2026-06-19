@@ -4,6 +4,8 @@
  */
 
 import { Cartoon, Character, Collectible } from "./types";
+// @ts-ignore
+import DoraemonMainImg from "./assets/images/regenerated_image_1781891869284.png";
 
 export const CARTOONS: Cartoon[] = [
   {
@@ -15,7 +17,7 @@ export const CARTOONS: Cartoon[] = [
     rating: 4.8,
     popularity: 96,
     description: "A futuristic robotic cat travels back in time from the 22nd century to aid a young, clumsy schoolboy named Nobita Nobi using a wide array of high-tech gadgets from his four-dimensional pocket.",
-    image: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=500&auto=format&fit=crop&q=80",
+    image: DoraemonMainImg,
     category: "Anime",
     silhouetteEmoji: "🐱🔔"
   },
